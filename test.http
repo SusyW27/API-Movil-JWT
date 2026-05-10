@@ -1,0 +1,29 @@
+### 1. Verificar estado de la API
+GET http://localhost/api_movil/
+
+### 2. Registrar nuevo usuario
+POST http://localhost/api_movil/api/register
+Content-Type: application/json
+
+{
+    "nombre": "Susana Acevedo",
+    "email": "susyW27@gmail.com",
+    "password": "123456"
+}
+
+### 3. Iniciar sesión con el usuario creado
+POST http://localhost/api_movil/api/login
+Content-Type: application/json
+
+{
+    "email": "susyW27@gmail.com",
+    "password": "123456"
+}
+
+### 4. Ver perfil (usa el TOKEN que te dio el login)
+GET http://localhost/api_movil/api/perfil
+Authorization: Bearer TU_TOKEN_AQUI
+
+### 5. Listar todos los usuarios
+GET http://localhost/api_movil/api/usuarios
+Authorization: Bearer TU_TOKEN_AQUI

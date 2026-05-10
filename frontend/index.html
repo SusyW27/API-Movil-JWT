@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Mi API Móvil - Panel de Control</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Mi API Móvil</h1>
+            <p>Panel de Control - Prueba tu API RESTful con JWT</p>
+        </div>
+
+        <!-- Indicador de conexión -->
+        <div id="connectionStatus" class="connection-status checking">
+            🔌 Verificando conexión con la API...
+        </div>
+
+        <div class="grid">
+            <!-- Tarjeta 1: Registro -->
+            <div class="card">
+                <h2>📝 1. Registro de Usuario</h2>
+                <div class="form-group">
+                    <label>Nombre completo</label>
+                    <input type="text" id="regNombre" placeholder="Nombre Apellido">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="regEmail" placeholder="tu@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Contraseña (mínimo 6 caracteres)</label>
+                    <input type="password" id="regPassword" placeholder="********">
+                </div>
+                <button id="btnRegistrar">✅ Crear Cuenta</button>
+                <div id="regResponse" class="response"></div>
+            </div>
+
+            <!-- Tarjeta 2: Login -->
+            <div class="card">
+                <h2>🔐 2. Iniciar Sesión</h2>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail" placeholder="tu@email.com">
+                </div>
+                <div class="form-group">
+                    <label>Contraseña</label>
+                    <input type="password" id="loginPassword" placeholder="********">
+                </div>
+                <button id="btnLogin">🚪 Iniciar Sesión</button>
+                <div id="loginResponse" class="response"></div>
+                <div id="tokenDisplay" class="token-info" style="display:none;"></div>
+            </div>
+
+            <!-- Tarjeta 3: Perfil y Usuarios -->
+            <div class="card">
+                <h2>👤 3. Acciones Protegidas</h2>
+                <div id="sessionStatus" class="token-info" style="background:#e6fffa; margin-bottom:15px;">
+                    ⚠️ No has iniciado sesión
+                </div>
+                <button id="btnPerfil">📄 Ver Mi Perfil</button>
+                <button id="btnUsuarios" class="btn-secondary">👥 Listar Todos los Usuarios</button>
+                <div id="perfilResponse" class="response"></div>
+                <div id="usuariosResponse" class="response"></div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>🔒 Tu contraseña segura</p>
+            <p>📱 API RESTful construida con PHP + JWT + MySQL</p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
