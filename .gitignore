@@ -1,0 +1,27 @@
+# Dependencias de Composer
+/vendor/
+
+# Archivos de configuración local y sensible
+.env
+.env.*
+!.env.example
+
+# Archivos propios del sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Archivos de log
+*.log
+*.cache
+
+# Archivos temporales del sistema y del proyecto
+*.tmp
+*.bak
+*.sql
